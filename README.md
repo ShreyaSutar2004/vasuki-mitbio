@@ -39,7 +39,7 @@ python -m venv venv
 venv\Scripts\activate
 
 # Prebuilt CPU wheel for the AI assistant (avoids needing a C++ compiler)
-pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+pip install llama-cpp-python==0.3.38 --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
 
 pip install .
 ```
