@@ -34,7 +34,7 @@ dependencies = [
   "requests",
   "langchain",
   "huggingface-hub",
-  "llama-cpp-python",
+  "llama-cpp-python==0.3.36",
   "PyQtWebEngine",
   "pandas",
   "ramplot"
