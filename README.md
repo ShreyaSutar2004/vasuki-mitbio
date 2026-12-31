@@ -26,6 +26,7 @@ Version 1.2.0 | Windows | Python 3.9 - 3.11 | MIT licence
 - Python 3.9, 3.10 or 3.11
 - A MODELLER licence key (free for academic use, from the Sali lab: https://salilab.org/modeller/)
 - About 1 GB of free disk space (the AI model is about 542 MB)
+- After installing MODELLER, set its installation path in your system environment variables (add it to `PATH` and `PYTHONPATH`, using the folders listed in the MODELLER guide)
 
 ---
 
